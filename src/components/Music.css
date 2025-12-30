@@ -1,0 +1,76 @@
+.tab-content {
+  text-align: center;
+}
+
+.jukebox-container {
+  width: 100%;
+  max-width: 320px;        /* control size here */
+  margin: 0 auto 6px;   /* center + spacing */
+}
+
+.jukebox-lottie {
+  width: 100%;
+  height: auto;
+}
+
+.songs-content {
+  margin-top: 5px;
+  display: flex;
+  flex-direction: column; /* vertical list */
+  gap: 5px;
+  align-items: center;
+  max-height: 320px; /* adjust based on your tab size */
+  overflow-y: auto;  /* makes it scrollable */
+  padding-right: 10px; /* optional, avoid scrollbar overlapping content */
+}
+
+.songs-content::-webkit-scrollbar {
+  width: 6px;
+}
+
+.songs-content::-webkit-scrollbar-thumb {
+  background-color: #aaa;
+  border-radius: 3px;
+}
+
+.songs-content::-webkit-scrollbar-track {
+  background-color: #f1f1f1;
+  border-radius: 3px;
+}
+
+.song-card {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+  padding: 14px 18px;
+  width: 320px;
+  background: #f7f7f7;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: transform 0.2s, background 0.2s;
+}
+
+.song-card:hover {
+  background: #ececec;
+  transform: scale(1.02);
+}
+
+.song-icon {
+  font-size: 28px;
+}
+
+.song-info {
+  text-align: left;
+}
+
+.song-title {
+  font-weight: bold;
+  font-size: 12px;
+  margin: 0;
+}
+
+.song-note {
+  font-size: 12px;
+  color: #666;
+  margin: 2px 0 0;
+}

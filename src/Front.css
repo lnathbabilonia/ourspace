@@ -1,0 +1,192 @@
+.front-container {
+  position: relative;
+  overflow: hidden;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #f0f9ff; /* Very light blue base */
+}
+
+.login-card {
+  z-index: 1;
+  /* Updated Background: Light blue gradient */
+  background: linear-gradient(135deg, #ffffff 0%, #e1f5fe 100%);
+  padding: 40px;
+  border-radius: 35px;
+  /* Blueish shadow to give it a "glow" */
+  box-shadow: 0 20px 40px rgba(135, 206, 250, 0.3);
+  width: 90%;
+  max-width: 380px;
+  text-align: center;
+  /* Solid light blue border */
+  border: 3px solid #b3e5fc;
+}
+
+.heart-badge {
+  background: white;
+  width: 70px;
+  height: 70px;
+  margin: -75px auto 20px auto; /* Pulls heart up to sit on the edge */
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 35px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  border: 3px solid #b3e5fc;
+  animation: pulse 2s infinite;
+}
+
+.dogicon {
+  height: 50px;      /* adjust height as needed */
+  width: auto;       /* keeps aspect ratio */
+  display: block;    /* optional: removes inline spacing */
+}
+
+.title {
+  color: #039be5; /* Stronger blue for text */
+  font-size: 26px;
+  font-weight: 800;
+  margin-bottom: 8px;
+}
+
+.subtitle {
+  color: #81d4fa;
+  font-size: 14px;
+  margin-bottom: 25px;
+  font-weight: 500;
+}
+
+.password-input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 15px;
+  border: 2px solid #b3e5fc;
+  background-color: white;
+  color: #0277bd;
+  font-size: 16px;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.password-input:focus {
+  border-color: #03a9f4;
+  outline: none;
+  box-shadow: 0 0 10px rgba(3, 169, 244, 0.2);
+}
+
+.submit-button {
+  background: #03a9f4;
+  color: white;
+  border: none;
+  padding: 15px;
+  border-radius: 15px;
+  font-weight: bold;
+  font-size: 16px;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: transform 0.2s;
+}
+
+.submit-button:hover {
+  background: #0288d1;
+  transform: translateY(-2px);
+}
+
+/* Background Hearts */
+.floating-heart {
+  position: absolute;
+  bottom: -50px;
+  font-size: 20px;
+  opacity: 0.5;
+  animation: floatUp 7s linear infinite;
+}
+
+@keyframes floatUp {
+  0% { transform: translateY(0) rotate(0deg); opacity: 0; }
+  10% { opacity: 0.7; }
+  90% { opacity: 0.7; }
+  100% { transform: translateY(-110vh) rotate(360deg); opacity: 0; }
+}
+
+@keyframes pulse {
+  0% { transform: scale(1); }
+  50% { transform: scale(1.1); }
+  100% { transform: scale(1); }
+}
+
+.input-error {
+  border-color: #ff8a80;
+  animation: shake 0.3s;
+}
+
+@keyframes shake {
+  0%, 100% { transform: translateX(0); }
+  25% { transform: translateX(-8px); }
+  75% { transform: translateX(8px); }
+}
+
+/* ... keep previous styles for front-container, login-card, heart-bg ... */
+
+/* Blur effect for the background card when popup shows */
+.blur-out {
+  filter: blur(4px);
+  pointer-events: none;
+  transition: filter 0.5s ease;
+}
+
+/* Full screen overlay */
+.popup-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(255, 255, 255, 0.7); /* Soft white transparent */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 100;
+  animation: fadeIn 0.5s ease;
+}
+
+.popup-content {
+  background: white;
+  padding: 40px;
+  border-radius: 30px;
+  text-align: center;
+  box-shadow: 0 10px 30px rgba(122, 178, 225, 0.3);
+  border: 3px solid #b3e5fc;
+}
+
+.popup-content h2 {
+  color: #039be5;
+  margin-top: 20px;
+}
+
+.popup-content p {
+  color: #81d4fa;
+  font-style: italic;
+}
+
+/* Simple Loading Spinner */
+.spinner {
+  width: 50px;
+  height: 50px;
+  border: 5px solid #f0f9ff;
+  border-top: 5px solid #03a9f4;
+  border-radius: 50%;
+  margin: 0 auto;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}

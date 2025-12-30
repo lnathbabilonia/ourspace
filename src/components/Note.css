@@ -1,0 +1,34 @@
+.tab-content {
+  max-width: 700px;          /* paper-like width */
+  margin: 40px auto;        /* center the "paper", not the text */
+  padding: 40px 50px;
+
+  background: #fff;
+  color: #333;
+
+  text-align: left;         /* IMPORTANT: no center text */
+  line-height: 1.8;         /* letter spacing */
+  font-size: 16px;
+
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+
+  font-family: "Georgia", "Times New Roman", serif;
+}
+
+.tab-content p {
+  margin-bottom: 20px;
+}
+
+.letter-image {
+  display: flex;
+  justify-content: center;
+  margin: 30px 0;
+}
+
+.letter-image img {
+  width: 280px;       /* adjust size */
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.15);
+}
